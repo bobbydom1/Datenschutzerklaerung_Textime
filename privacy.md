@@ -1,6 +1,6 @@
 # Datenschutzerklärung (Privacy Policy)
 
-**Stand:** 7. Oktober 2025  
+**Stand:** 28. November 2026  
 **Geltungsbereich:** Mobile App *Wordclock_Homesolutions* (Android/iOS) und begleitende Online‑Präsenzen, soweit nachfolgend benannt.
 
 Wir, **HOMESOLUTIONS**, nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Diese Datenschutzerklärung erläutert, **welche Daten** unsere App verarbeitet, **zu welchen Zwecken**, **auf welcher Rechtsgrundlage** und **welche Rechte** Sie haben.
@@ -10,8 +10,8 @@ Wir, **HOMESOLUTIONS**, nehmen den Schutz Ihrer persönlichen Daten sehr ernst. 
 ## 1. Verantwortlicher
 
 HOMESOLUTIONS (Choquet)  
-Schillerstr. 31  
-70825 Korntal‑Münchingen, Deutschland  
+Treskowallee 88  
+10318 Berlin, Deutschland  
 E‑Mail: **homesolutions.shopping@gmail.com**
 
 
