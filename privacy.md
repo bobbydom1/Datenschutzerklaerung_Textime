@@ -1,7 +1,7 @@
 # Datenschutzerklärung (Privacy Policy)
 
 **Stand:** 28. November 2026  
-**Geltungsbereich:** Mobile App *Wordclock_Homesolutions* (Android/iOS) und begleitende Online‑Präsenzen, soweit nachfolgend benannt.
+**Geltungsbereich:** Mobile App *TEXTime* – früher *Wordclock_Homesolutions* (Android/iOS) und begleitende Online‑Präsenzen, soweit nachfolgend benannt.
 
 Wir, **HOMESOLUTIONS**, nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Diese Datenschutzerklärung erläutert, **welche Daten** unsere App verarbeitet, **zu welchen Zwecken**, **auf welcher Rechtsgrundlage** und **welche Rechte** Sie haben.
 
